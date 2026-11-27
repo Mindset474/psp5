@@ -1,6 +1,6 @@
 # 🎮 psp5 - Modern dark game launcher for PSP
 
-[![Download psp5](https://img.shields.io/badge/Download-psp5-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mindset474/psp5)
+[![Download psp5](https://img.shields.io/badge/Download-psp5-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mindset474/psp5/releases)
 
 ## 🌟 Overview
 
@@ -10,7 +10,7 @@ This guide is written for everyday Windows users. You do not need programming kn
 
 The project is available at the official GitHub page:
 
-[https://github.com/Mindset474/psp5](https://github.com/Mindset474/psp5)
+[https://github.com/Mindset474/psp5/releases](https://github.com/Mindset474/psp5/releases)
 
 ## ✨ What psp5 Does
 
@@ -31,9 +31,9 @@ Homebrew means community-made games and applications for the PSP. psp5 is part o
 
 Visit this link to download the application:
 
-[https://github.com/Mindset474/psp5](# 🎮 psp5 - Modern Dark Launcher for Your PSP
+[https://github.com/Mindset474/psp5/releases](# 🎮 psp5 - Modern Dark Launcher for Your PSP
 
-[![Download psp5](https://img.shields.io/badge/Download-psp5-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mindset474/psp5)
+[![Download psp5](https://img.shields.io/badge/Download-psp5-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mindset474/psp5/releases)
 
 ## 🌟 Overview
 
@@ -43,7 +43,7 @@ This guide is written for everyday Windows users. You do not need programming kn
 
 The official project page is here:
 
-[https://github.com/Mindset474/psp5](https://github.com/Mindset474/psp5)
+[https://github.com/Mindset474/psp5/releases](https://github.com/Mindset474/psp5/releases)
 
 ## 🎯 What psp5 Does
 
@@ -91,7 +91,7 @@ psp5 is a small launcher, so it does not need a large amount of space. The main 
 
 Visit this link to download the application:
 
-[https://github.com/Mindset474/psp5](https://github.com/Mindset474/psp5)
+[https://github.com/Mindset474/psp5/releases](https://github.com/Mindset474/psp5/releases)
 
 The GitHub page is the official place to get psp5. Open the link in your browser, then use the download option provided on that page. The page contains the files and details for psp5. Keep the download in a folder you can find easily, such as your Downloads folder.
 
@@ -149,7 +149,7 @@ If the launcher opens but your games do not appear, check that your games are in
 
 ## ❓ Frequently Asked# 🎮 psp5 - Modern Dark Launcher for Your PSP
 
-[![Download psp5](https://img.shields.io/badge/Download-psp5-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mindset474/psp5)
+[![Download psp5](https://img.shields.io/badge/Download-psp5-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mindset474/psp5/releases)
 
 ## 🌟 Overview
 
@@ -159,7 +159,7 @@ This guide is written for everyday Windows users. You do not need programming kn
 
 The official project page is here:
 
-[https://github.com/Mindset474/psp5](https://github.com/Mindset474/psp5)
+[https://github.com/Mindset474/psp5/releases](https://github.com/Mindset474/psp5/releases)
 
 ## 🎯 What psp5 Does
 
@@ -207,7 +207,7 @@ psp5 is a small launcher, so it does not need a large amount of space. The main 
 
 Visit this link to download the application:
 
-[https://github.com/Mindset474/psp5](https://github.com/Mindset474/psp5)
+[https://github.com/Mindset474/psp5/releases](https://github.com/Mindset474/psp5/releases)
 
 The GitHub page is the official place to get psp5. Open the link in your browser, then use the download option provided on that page. The page contains the files and details for psp5. Keep the download in a folder you can find easily, such as your Downloads folder.
 
@@ -275,7 +275,7 @@ No. psp5 is a launcher for the PSP. You use Windows to download and prepare the 
 Yes. psp5 is designed to work with ARK-5 and can replace ARK's own launcher. The download page explains where the launcher files need to go.
 
 **Where do I get psp5?**  
-Visit [https://github.com/Mindset474/psp5](https://github.com/Mindset474/psp5) to download the application.
+Visit [https://github.com/Mindset474/psp5/releases](https://github.com/Mindset474/psp5/releases) to download the application.
 
 **What is ARK-5?**  
 ARK-5 is custom firmware for the PSP. Custom firmware lets your PSP run homebrew launchers and applications like psp5.
@@ -290,6 +290,6 @@ Yes. Keep a backup of your memory stick before you copy psp5 files. If you want 
 
 Download psp5 here:
 
-[https://github.com/Mindset474/psp5](https://github.com/Mindset474/psp5)
+[https://github.com/Mindset474/psp5/releases](https://github.com/Mindset474/psp5/releases)
 
 Keywords: ark-5, homebrew, launcher, psp, pspdev
